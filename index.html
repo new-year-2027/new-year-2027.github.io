@@ -1,5 +1,85 @@
 
-    
+    <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Элина Бутенко"><title>Первые 12 дней Нового года</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#fffaf0;background:#09172e;font:16px Arial,sans-serif}header{position:relative;isolation:isolate;overflow:hidden;background:#0b1933}canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}nav,article,main{width:86%;max-width:1280px;margin:auto}nav,nav a,aside,summary,footer{display:flex;align-items:center}nav,aside,footer{justify-content:space-between}nav{height:92px;border-bottom:1px solid #ffffff30}a{color:inherit;text-decoration:none}nav a{gap:12px;font-size:15px}nav a:first-child{font:26px Georgia}svg,i,em,small,b{color:#f6d393}i{font-style:normal;font-size:22px}article{padding:clamp(78px,8vw,142px) 0 160px}small{font:bold 12px Arial;letter-spacing:2.6px;text-transform:uppercase}h1,h2,h3{font:normal clamp(60px,7.3vw,115px)/1 Georgia;margin:26px 0;letter-spacing:-.04em}article p{max-width:465px;width:46%;font:18px/1.6 Arial;color:#e2e9f6}button,.cta{display:inline-flex;gap:24px;align-items:center;background:#f7d699;color:#11213a;border:0;padding:18px 29px;border-radius:40px;font:bold 16px Arial;cursor:pointer;margin-top:16px}.cta:hover,button:hover{background:#ffe6ba}main{padding:56px 0}h2{font-size:clamp(40px,4.4vw,76px);margin:16px 0 36px}aside span{color:#f5d49c}details,footer{border-top:1px solid #ffffff30}summary{cursor:pointer;padding:25px 0;list-style:none;gap:25px}summary::-webkit-details-marker{display:none}b{width:105px;font-weight:400}h3{font-size:clamp(24px,2.5vw,40px);margin:0;letter-spacing:-.02em}summary i{margin-left:auto}summary i:after{content:'＋'}[open] i:after{content:'−'}section{margin:0 0 36px 130px;max-width:720px;line-height:1.7;color:#dbe3f2;font-size:18px}footer{padding:30px 0;color:#c3cee1;font-size:14px}summary:hover h3,nav a:hover,footer a:hover{color:#ffd993}
+@media(max-width:720px){nav{height:70px}nav a:first-child{font-size:20px;gap:5px}nav a{font-size:13px;gap:4px}article{padding:54px 0 365px}article p{width:100%;font-size:16px}h1{font-size:12.6vw;margin:18px 0}summary{gap:6px}h3{overflow-wrap:anywhere;min-width:0}b{font-size:13px;width:70px;flex-shrink:0}section{margin-left:0;font-size:16px}aside{display:block}aside span{display:block;margin-bottom:20px}main{padding-top:30px}footer{font-size:12px}}
+</style>
+<header id="top"><canvas></canvas><nav><a href="#top"><svg width="38" height="42" viewBox="-20 -22 40 44" stroke="currentColor" fill="none"><path d="M0 -21Q1 -2 14 0Q1 2 0 21Q-1 2 -14 0Q-1 -2 0 -21M-11 -11L11 11M11 -11L-11 11"/><circle r="16" stroke-dasharray="1 3"/></svg>12 дней</a><a href="#days">Календарь практик <i>↓</i></a></nav>
+<article><small>1 — 12 января 2027</small><h1>Первые 12 дней<br><em>Нового года</em></h1><p>Каждый из первых двенадцати дней января посвящён одной сфере жизни. Выберите время для себя, близких и планов на год.</p><a class="cta" href="#days">Начать практику <span>↓</span></a></article></header>
+<main id="days"><small>✦ &nbsp; Январь 2027</small><aside><h2>Календарь практик</h2><span id="count" aria-live="polite"></span></aside><div></div><p style="text-align:center;font:clamp(26px,4vw,52px)/1.2 Georgia;margin:48px 0"><em>Хорошего начала года</em></p><footer>Автор — Элина Бутенко<a href="#top">Наверх ↑</a></footer></main>
+<script>
+const days=[["Забота о себе", "Олицетворяет физическое тело и красоту. День необходимо посвятить себе, уделить особое внимание своему здоровью и внешнему виду. Можно прописать, что вам хотелось бы изменить в себе и составить мини-план того, как вы планируете достичь этого результата. В этот день нужно сделать что-то для своего самосовершенствования. Хорошо будет улучшить свой внешний вид, купить себе новый наряд, весь день ходить в чем-то новом и красивом. В общем, посвятите первый день самому главному человеку в вашей жизни — СЕБЕ!"], ["Финансы и достаток", "Основной аспект – это финансы. Постарайтесь, по возможности, не тратить деньги в этот день. Напишите свои мечты и планы в части финансового благополучия – сколько вы бы хотели зарабатывать ежемесячно, опишите свои профессиональные планы и мечты (кем бы хотели работать, на какой должности и пр.). Рекомендуется в этот день купить новый кошелёк. Полезно именно во второй день Соляра принимать подарки. Также желательно отдать все долги и собрать их с должников. Во 2-ой день ни в коем случае не давайте в долг и сами не берите. В этот день лучше вообще не отдавать много своих денег, а, наоборот, нужно постараться получить их из разных источников — по поверью, это символизирует достаток в новом году."], ["Общение и обучение", "Символизирует общение, информацию, обучение. В этот день почитайте, начните новое обучение, пообщайтесь с друзьями на позитивные темы. Опишите, чем бы вам хотелось начать заниматься, что новое вы хотите узнать и освоить (желательно начать реализацию этих желаний). Нельзя ругаться в этот день, нельзя засорять свою речь грубыми словами, тем более матом. Желательно весело провести время со своими братьями, сёстрами, одноклассниками, одногруппниками, соседями."], ["Семья и род", "День рода и семьи. Надо провести день с семьёй или поставить перед собой цель улучшить с ними отношения. Пересмотрите старые фотоальбомы, наведите порядок в своём доме. Мысленно поблагодарите всех предков за дарованную вам жизнь, возможно, кого-то придется простить. Сделайте медитацию, связанную с родом. Этот день считается лучшим для изучения эзотерики."], ["Творчество и любовь", "Этот день нужно посвятить творчеству, удовольствию, любви и детям. Устройте себе праздник и занимайтесь тем, что приносит вам максимальное удовольствие. Ни в коем случае нельзя скучать! Помните, это задел на весь будущий год. Надо веселиться и получать удовольствие от жизни."], ["Здоровье и привычки", "Уделите особое внимание своему здоровью и рациону питания. Дарите свою любовь родным и друзьям – чем больше вы подарите тепла своим близким, тем больше его вернется вам в течение года. Запишите свои мечты об идеальной работе, представьте ее во всех красках. В этот день лучше не переедать и употреблять только полезную пищу. Сделайте какие-нибудь полезные процедуры: попарьтесь в бане, сделайте массаж, займитесь йогой и т. д. Занимайтесь обычными бытовыми делами и работой. Пообщайтесь с животными."], ["Отношения и партнёрство", "День брака и партнерства (как личного, так и делового). В этот день важно прописать, с каким партнером вы хотите идти по жизни в браке и на работе. А если вы состоите в отношениях – проведите время вместе. Постарайтесь провести этот день без ссор и конфликтов. Следите за тем, чтобы не поругаться со своим партнёром в этот день, не выясняйте отношения, не высказывайте претензий. Лучше расскажите о своих светлых чувствах, покажите, насколько вы цените и дорожите друг другом. Пусть ваши отношения будут очень гармоничными и счастливыми в этот день."], ["Долги и освобождение от лишнего", "День денег и отдачи долгов. Нужно избавиться от всего старого. Например, разобрать свой гардероб, навести порядок в шкафу и выбросить то, что больше вам не пригодится – таким образом вы притянете в свою жизнь что-то новое. Избегайте рисков и чужих денег. Не берите кредит. В нумерологии восьмёрка символизирует достаток. Откройте счет в банке на 8000, 80 000, 8888 и т.д., как символический жест."], ["Знания и путешествия", "День науки. В этот день важно учиться, учить других, посвятить время образованию. Также опишите, в каких странах и местах вы хотели бы побывать. Напишите, какие страны вы хотите посетить, какое образование получить, какого учителя хотели бы встретить; Если учитель уже есть — пообщайтесь с ним сегодня, это будет очень благоприятно; Если в этот день вы осознанно отправитесь в путешествие, то весь год будете путешествовать."], ["Карьера и цели", "День карьеры. Сегодняшний день про вашу карьеру, начальство, цели, достижения. Пропишите, кем вы хотите видеть себя через год, на какой позиции, какой деятельностью вы хотели бы заниматься, что могло бы приносить вам и хороший доход, и удовольствие."], ["Друзья и единомышленники", "Друзья и клубы по интересам. В этот день встречайтесь, общайтесь с единомышленниками. И ни в коем случае нельзя быть в одиночестве! Пообщайтесь с другом, даже если он у вас один и живет на северном полюсе. Найдите «своих» — тех, с кем вы на одной волне, ощутите себя частью коллектива единомышленников."], ["Уединение и добрые дела", "Лучше побыть в одиночестве. Например, заняться медитацией, верующим – посетить храм. Постарайтесь в этот день думать только о хорошем и отбросить все плохие мысли. Также этот день отлично подходит для избавления от вредных привычек. Важно в этот день сделать хотя бы одно доброе дело: помочь людям, животным, сделать пожертвование в фонд или приют."]],box=document.querySelector('main div')
+let done=[]
+try{done=JSON.parse(localStorage.jan27||'[]')}catch{}
+function update(){document.querySelector('#count').textContent='Выполнено '+done.length+' из 12';box.querySelectorAll('details').forEach((d,n)=>{let yes=done.includes(n);d.querySelector('b').textContent=(n+1)+' января'+(yes?' ✓':'');d.querySelector('button').textContent=yes?'✓ Выполнено · Отменить':'Отметить выполненным'})}
+days.forEach(([title,body],n)=>{
+let d=document.createElement('details');d.open=!n;d.innerHTML='<summary><b></b><h3>'+title+'</h3><i></i></summary><section>'+body+'<br><button></button></section>';box.append(d)
+d.querySelector('button').onclick=()=>{done=done.includes(n)?done.filter(k=>k!==n):done.concat(n);try{localStorage.jan27=JSON.stringify(done)}catch{}update()}})
+update()
+document.querySelector('.cta').onclick=()=>box.firstChild.open=true
+function draw(){
+const c=document.querySelector('canvas'),g=c.getContext('2d'),w=c.clientWidth,h=c.clientHeight,m=w<=720
+c.width=w*2;c.height=h*2;g.scale(2,2)
+let seed=124,r=()=> (seed=seed*16807%2147483647)/2147483647
+function dot(x,y,s,col){g.fillStyle=col;g.beginPath();g.arc(x,y,s,0,7);g.fill()}
+function glow(x,y,s,col){let a=g.createRadialGradient(x,y,0,x,y,s);a.addColorStop(0,col);a.addColorStop(1,'transparent');dot(x,y,s,a)}
+function poly(col,...p){g.fillStyle=col;g.beginPath();for(let j=0;j<p.length;j+=2)g.lineTo(p[j],p[j+1]);g.fill()}
+let sky=g.createLinearGradient(0,0,0,h);['#061327','#10274d','#496c99','#bed1e8'].forEach((v,i)=>sky.addColorStop([0,.54,.81,1][i],v));g.fillStyle=sky;g.fillRect(0,0,w,h)
+let X=w*(m?.68:.755),Y=m?h-270:h*.34,S=m?36:Math.min(w*.055,87)
+glow(X,Y,S*4,'#628bd077')
+for(let i=0;i<w*1.2;i++){let x=r()*w,y=r()*h;if(x<w*.53&&r()<.78)continue;dot(x,y,r()**3*1.6+.24,'#fff6dc99')}
+for(let k of [1.64,1.72,2.45]){g.strokeStyle='#ffdb9355';g.lineWidth=.7;g.beginPath();g.arc(X,Y,S*k,-3.4,2.6);g.stroke()}
+glow(X,Y,S*2,'#ffca6999')
+g.save();g.translate(X,Y);g.rotate(-.58);g.beginPath();g.arc(0,0,S,.96,Math.PI*2-.96);g.arc(S*1.15,0,S,Math.PI+.96,Math.PI-.96,true);g.fillStyle='#ffdf9c';g.fill();g.clip()
+for(let i=0;i<5000;i++)dot((r()*2-1)*S,(r()*2-1)*S,r()*2,r()<.5?'#fffbe966':'#cb91452a');g.restore()
+for(let i=0;i<31;i++){let a=r()*6.28,l=i<8?1.72:1.2+r()*3.6,x=X+Math.cos(a)*S*l,y=Y+Math.sin(a)*S*l,t=r()*11+4;glow(x,y,t*2,'#ffc35577');poly('#ffe3a7',x,y-t,x+t*.13,y-t*.13,x+t*.7,y,x+t*.13,y+t*.13,x,y+t,x-t*.13,y+t*.13,x-t*.7,y,x-t*.13,y-t*.13)}
+function pine(x,y,t,col){g.fillStyle=col;g.fillRect(x-t*.012,y-t,t*.024,t);for(let j=1;j<37;j++){let z=j/37,L=t*z*.22*(.4+r()*.6),v=y-t+z*t*.86;for(let f of [-1,1]){let u=x+L*f;poly(col,x,v-t*.12,u,v+t*.07,x+L*f*.44,v+t*.05,x,v+t*.1);if(j%3==0)poly('#e4f4ff66',x,v-t*.12,u,v+t*.07,x+L*f*.4,v)}}}
+for(let j=0;j<5;j++){let col=['#53729a','#334f79','#1d3861','#102749','#09172e'][j],base=h-(4-j)*(m?39:h*.071)-16
+for(let x=0;x<w;x+=2){let y=base+Math.sin(x/w*8+j)*24+Math.cos(x/w*15+j)*11-35*Math.abs(x/w-.7);if(!m)y+=Math.max(0,.52-x/w)*260
+g.fillStyle=col;g.fillRect(x,y,3,h);if(r()<.52)pine(x,y+4,(10+r()**2*(20+j*14))*(m?.55:1),col)}
+if(j==2){
+g.save();g.translate(X,h-(m?93:135));let scale=m?.64:1;g.scale(scale,scale)
+poly('#17223c',-68,0,-68,-53,25,-53,56,-80,85,-49,85,0)
+poly('#432d2a',25,0,25,-52,56,-82,85,-50,85,0)
+g.fillStyle='#16243b';g.fillRect(-27,-101,13,36)
+poly('#c6dafa',-80,-48,-50,-85,56,-85,96,-46,85,-48,56,-74,23,-46)
+for(let x of [-53,-18,42,62]){glow(x+6,-22,34,'#ff8d23bb');g.fillStyle='#ffe39b';g.fillRect(x,-32,12,19);g.fillStyle='#683921';g.fillRect(x+5,-32,1,19);g.fillRect(x,-24,12,1)}
+for(let i=0;i<(m?26:42);i++)glow(-20-Math.sin(i/8)*9-i,-101-i*2,7+i*.48,'#fffdee22')
+g.restore()}}
+for(let i=0;i<35;i++){let x=r()**2*w*.19;pine(i%2?x:w-x,h+40,(m?150:340)*(.46+r())*(1-x/w*3),'#08172e')}
+// Festive fir
+g.save()
+const scaleTree=m?.66:Math.min(1.23,w/1130)
+g.translate(w*(m?.246:.55),h-40-268*scaleTree)
+g.scale(scaleTree,scaleTree)
+seed=2027
+for(let j=6;j>=0;j--){
+ const y=j*33,L=22+j*11
+ poly('#082633',0,y,-L,y+70,0,y+77,L,y+70)
+ for(let f of [-1,1])for(let k=0;k<25;k++){
+ let x=f*L*(1-k/27),v=y+65+r()*11
+ poly(k%2?'#114555':'#0b3545',0,y+r()*18,x,v,x*.61,v-12,0,y+48)
+ if(k%4===0)poly('#97c6dc88',0,y+9,x,v,x*.63,v-16)
+ }
+}
+for(let j=0;j<6;j++){
+ let L=14+j*11,N=4+j*2
+ for(let k=0;k<=N;k++){
+ let t=k/N*2-1,x=t*L,y=49+j*36+10*(1-t*t)+t*7
+ glow(x,y,14,'#ffb13ae0');dot(x,y,2.3,'#fffbd4')
+ if(k%3===1){dot(x,y+12,4.6,k%2?'#de4542':'#eaa539');dot(x-1,y+10,1.4,'#fff5cc')}
+ }
+}
+glow(0,0,48,'#ffbb41ed')
+let star=[]
+for(let i=0;i<10;i++){let a=i*Math.PI/5,l=i%2?8:19;star.push(l*Math.sin(a),-l*Math.cos(a))}
+poly('#ffe18a',...star);glow(0,0,12,'#fff')
+g.restore()
+let shade=g.createLinearGradient(0,h-90,0,h);shade.addColorStop(0,'transparent');shade.addColorStop(1,'#09172e');g.fillStyle=shade;g.fillRect(0,h-90,w,90)
+}
+draw();window.onresize=draw
+</script></html>
+
   
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Элина Бутенко"><title>Первые 12 дней Нового года</title>
 <style>
